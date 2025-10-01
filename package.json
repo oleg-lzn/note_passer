@@ -2,6 +2,7 @@
   "name": "next_app",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
@@ -9,13 +10,19 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "doodle.css": "^0.0.2",
+    "next": "15.1.7",
+    "promised-sqlite3": "^2.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "next": "15.1.7"
+    "sqlite3": "^5.1.7"
   },
   "devDependencies": {
+    "@eslint/eslintrc": "^3",
     "eslint": "^9",
     "eslint-config-next": "15.1.7",
-    "@eslint/eslintrc": "^3"
+    "eslint-plugin-sql": "^3.2.2",
+    "prettier": "^3.6.2",
+    "prettier-plugin-sql": "^0.19.2"
   }
 }
